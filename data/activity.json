@@ -35,17 +35,17 @@
     "repo": "kics"
   },
   {
-    "date": "2026-11-14",
+    "date": "2026-11-27",
     "kind": "release",
     "owner": "CycloneDX",
-    "ref": "v13.8.0",
+    "ref": "v13.9.0",
     "repo": "cdxgen"
   },
   {
-    "date": "2026-11-20",
+    "date": "2026-11-24",
     "kind": "release",
     "owner": "DefectDojo",
-    "ref": "3.5.202",
+    "ref": "3.5.300",
     "repo": "django-DefectDojo"
   },
   {
@@ -140,10 +140,10 @@
     "repo": "phpvulhunter"
   },
   {
-    "date": "2026-11-19",
+    "date": "2026-11-27",
     "kind": "release",
     "owner": "OpenCTI-Platform",
-    "ref": "7.261119.0",
+    "ref": "7.261127.0",
     "repo": "opencti"
   },
   {
@@ -294,10 +294,10 @@
     "repo": "cloudsploit"
   },
   {
-    "date": "2026-08-05",
+    "date": "2026-11-30",
     "kind": "release",
     "owner": "aquasecurity",
-    "ref": "v0.16.0",
+    "ref": "v0.17.0",
     "repo": "kube-bench"
   },
   {
@@ -336,17 +336,17 @@
     "repo": "beef"
   },
   {
-    "date": "2026-11-19",
+    "date": "2026-11-25",
     "kind": "release",
     "owner": "bridgecrewio",
-    "ref": "3.4.6",
+    "ref": "3.4.11",
     "repo": "checkov"
   },
   {
-    "date": "2026-11-13",
+    "date": "2026-11-27",
     "kind": "release",
     "owner": "caido",
-    "ref": "v0.59.1",
+    "ref": "v0.60.0",
     "repo": "caido"
   },
   {
@@ -392,9 +392,8 @@
     "repo": "docker-bench-security"
   },
   {
-    "date": null,
-    "error": "gh: Git Repository is empty. (HTTP 409)",
-    "kind": "unknown",
+    "date": "2026-11-25",
+    "kind": "commit",
     "owner": "drwetter",
     "ref": null,
     "repo": "testssl.sh"
@@ -456,10 +455,10 @@
     "repo": "impacket"
   },
   {
-    "date": "2026-11-20",
+    "date": "2026-11-30",
     "kind": "release",
     "owner": "frida",
-    "ref": "17.27.4",
+    "ref": "17.30.0",
     "repo": "frida"
   },
   {
@@ -505,10 +504,10 @@
     "repo": "tsunami-security-scanner"
   },
   {
-    "date": "2026-11-12",
+    "date": "2026-11-30",
     "kind": "release",
     "owner": "greenbone",
-    "ref": "v23.52.12",
+    "ref": "v23.52.14",
     "repo": "openvas-scanner"
   },
   {
@@ -533,10 +532,10 @@
     "repo": "hakrawler"
   },
   {
-    "date": "2026-10-25",
+    "date": "2026-11-30",
     "kind": "release",
     "owner": "hashcat",
-    "ref": "v8.0.0",
+    "ref": "v8.1.0",
     "repo": "hashcat"
   },
   {
@@ -554,10 +553,10 @@
     "repo": "Detect-It-Easy"
   },
   {
-    "date": "2026-10-29",
+    "date": "2026-11-27",
     "kind": "release",
     "owner": "infobyte",
-    "ref": "v5.25.4",
+    "ref": "v5.26.0",
     "repo": "faraday"
   },
   {
@@ -666,10 +665,10 @@
     "repo": "caldera"
   },
   {
-    "date": "2026-03-29",
+    "date": "2026-11-29",
     "kind": "release",
     "owner": "nabla-c0d3",
-    "ref": "6.3.1",
+    "ref": "7.0.0",
     "repo": "sslyze"
   },
   {
@@ -729,10 +728,10 @@
     "repo": "codemodder-python"
   },
   {
-    "date": "2026-10-30",
+    "date": "2026-11-27",
     "kind": "release",
     "owner": "pmd",
-    "ref": "pmd_releases/7.29.0",
+    "ref": "pmd_releases/7.30.0",
     "repo": "pmd"
   },
   {
@@ -785,17 +784,17 @@
     "repo": "subfinder"
   },
   {
-    "date": "2026-11-22",
+    "date": "2026-11-29",
     "kind": "release",
     "owner": "projectdiscovery",
-    "ref": "v0.3.11",
+    "ref": "v0.3.12",
     "repo": "wappalyzergo"
   },
   {
-    "date": "2026-11-23",
+    "date": "2026-11-27",
     "kind": "release",
     "owner": "prowler-cloud",
-    "ref": "5.52.0",
+    "ref": "5.53.0",
     "repo": "prowler"
   },
   {
@@ -876,10 +875,10 @@
     "repo": "security-code-scan"
   },
   {
-    "date": "2026-11-18",
+    "date": "2026-11-24",
     "kind": "release",
     "owner": "semgrep",
-    "ref": "v1.186.0",
+    "ref": "v1.187.0",
     "repo": "semgrep"
   },
   {
@@ -1016,10 +1015,10 @@
     "repo": "waybackurls"
   },
   {
-    "date": "2026-11-19",
+    "date": "2026-11-23",
     "kind": "release",
     "owner": "trufflesecurity",
-    "ref": "v3.100.0",
+    "ref": "v3.100.1",
     "repo": "trufflehog"
   },
   {
@@ -1030,10 +1029,10 @@
     "repo": "WhatWeb"
   },
   {
-    "date": "2026-05-03",
+    "date": "2026-11-27",
     "kind": "release",
     "owner": "vanhauser-thc",
-    "ref": "v9.7",
+    "ref": "v9.9",
     "repo": "thc-hydra"
   },
   {
@@ -1058,10 +1057,10 @@
     "repo": "wapiti"
   },
   {
-    "date": "2026-11-09",
+    "date": "2026-11-25",
     "kind": "release",
     "owner": "wazuh",
-    "ref": "v4.14.10",
+    "ref": "v4.14.11",
     "repo": "wazuh"
   },
   {
@@ -1093,10 +1092,10 @@
     "repo": "rengine"
   },
   {
-    "date": "2025-12-15",
+    "date": "2026-11-29",
     "kind": "release",
     "owner": "zaproxy",
-    "ref": "v2.17.0",
+    "ref": "v2.17.1",
     "repo": "zaproxy"
   },
   {
