@@ -28,10 +28,10 @@
     "repo": "sliver"
   },
   {
-    "date": "2026-11-09",
+    "date": "2026-12-04",
     "kind": "release",
     "owner": "Checkmarx",
-    "ref": "v2.2.1",
+    "ref": "v2.2.3",
     "repo": "kics"
   },
   {
@@ -42,10 +42,10 @@
     "repo": "cdxgen"
   },
   {
-    "date": "2026-11-24",
+    "date": "2026-12-07",
     "kind": "release",
     "owner": "DefectDojo",
-    "ref": "3.5.300",
+    "ref": "3.6.0",
     "repo": "django-DefectDojo"
   },
   {
@@ -84,17 +84,17 @@
     "repo": "Havoc"
   },
   {
-    "date": "2026-11-23",
+    "date": "2026-12-07",
     "kind": "release",
     "owner": "MISP",
-    "ref": "v2.5.53",
+    "ref": "v2.5.54",
     "repo": "MISP"
   },
   {
-    "date": "2026-11-18",
+    "date": "2026-12-07",
     "kind": "release",
     "owner": "MobSF",
-    "ref": "v4.6.9",
+    "ref": "v4.7.1",
     "repo": "Mobile-Security-Framework-MobSF"
   },
   {
@@ -140,10 +140,10 @@
     "repo": "phpvulhunter"
   },
   {
-    "date": "2026-11-27",
+    "date": "2026-12-07",
     "kind": "release",
     "owner": "OpenCTI-Platform",
-    "ref": "7.261127.0",
+    "ref": "7.261207.0",
     "repo": "opencti"
   },
   {
@@ -189,10 +189,10 @@
     "repo": "sigma"
   },
   {
-    "date": "2026-11-04",
+    "date": "2026-12-03",
     "kind": "release",
     "owner": "SonarSource",
-    "ref": "26.11.0.134175",
+    "ref": "26.12.0.136340",
     "repo": "sonarqube"
   },
   {
@@ -315,10 +315,10 @@
     "repo": "tfsec"
   },
   {
-    "date": "2026-11-05",
+    "date": "2026-12-01",
     "kind": "release",
     "owner": "aquasecurity",
-    "ref": "v0.76.2",
+    "ref": "v0.77.0",
     "repo": "trivy"
   },
   {
@@ -336,10 +336,10 @@
     "repo": "beef"
   },
   {
-    "date": "2026-11-25",
+    "date": "2026-12-01",
     "kind": "release",
     "owner": "bridgecrewio",
-    "ref": "3.4.11",
+    "ref": "3.4.14",
     "repo": "checkov"
   },
   {
@@ -455,10 +455,10 @@
     "repo": "impacket"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-05",
     "kind": "release",
     "owner": "frida",
-    "ref": "17.30.0",
+    "ref": "17.31.0",
     "repo": "frida"
   },
   {
@@ -504,10 +504,10 @@
     "repo": "tsunami-security-scanner"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-04",
     "kind": "release",
     "owner": "greenbone",
-    "ref": "v23.52.14",
+    "ref": "v23.53.1",
     "repo": "openvas-scanner"
   },
   {
@@ -623,10 +623,10 @@
     "repo": "subDomainsBrute"
   },
   {
-    "date": "2026-11-17",
+    "date": "2026-12-02",
     "kind": "release",
     "owner": "llvm",
-    "ref": "llvmorg-23.1.6",
+    "ref": "llvmorg-23.1.7",
     "repo": "llvm-project"
   },
   {
@@ -665,10 +665,10 @@
     "repo": "caldera"
   },
   {
-    "date": "2026-11-29",
+    "date": "2026-12-06",
     "kind": "release",
     "owner": "nabla-c0d3",
-    "ref": "7.0.0",
+    "ref": "7.0.1",
     "repo": "sslyze"
   },
   {
@@ -700,10 +700,10 @@
     "repo": "osquery"
   },
   {
-    "date": "2026-11-19",
+    "date": "2026-12-06",
     "kind": "release",
     "owner": "ossec",
-    "ref": "4.5.0",
+    "ref": "4.5.1",
     "repo": "ossec-hids"
   },
   {
@@ -756,17 +756,17 @@
     "repo": "dnsx"
   },
   {
-    "date": "2026-09-08",
+    "date": "2026-12-07",
     "kind": "release",
     "owner": "projectdiscovery",
-    "ref": "v1.12.0",
+    "ref": "v1.13.1",
     "repo": "httpx"
   },
   {
-    "date": "2026-10-05",
+    "date": "2026-12-02",
     "kind": "release",
     "owner": "projectdiscovery",
-    "ref": "v1.8.0",
+    "ref": "v1.9.0",
     "repo": "katana"
   },
   {
@@ -784,17 +784,17 @@
     "repo": "subfinder"
   },
   {
-    "date": "2026-11-29",
+    "date": "2026-12-06",
     "kind": "release",
     "owner": "projectdiscovery",
-    "ref": "v0.3.12",
+    "ref": "v0.3.13",
     "repo": "wappalyzergo"
   },
   {
-    "date": "2026-11-27",
+    "date": "2026-12-04",
     "kind": "release",
     "owner": "prowler-cloud",
-    "ref": "5.53.0",
+    "ref": "5.54.0",
     "repo": "prowler"
   },
   {
@@ -875,10 +875,10 @@
     "repo": "security-code-scan"
   },
   {
-    "date": "2026-11-24",
+    "date": "2026-12-02",
     "kind": "release",
     "owner": "semgrep",
-    "ref": "v1.187.0",
+    "ref": "v1.188.0",
     "repo": "semgrep"
   },
   {
@@ -938,10 +938,10 @@
     "repo": "snort3"
   },
   {
-    "date": "2026-11-19",
+    "date": "2026-12-04",
     "kind": "release",
     "owner": "snyk",
-    "ref": "v1.1309.0",
+    "ref": "v1.1309.1",
     "repo": "cli"
   },
   {
@@ -1099,10 +1099,10 @@
     "repo": "zaproxy"
   },
   {
-    "date": "2026-10-26",
+    "date": "2026-12-02",
     "kind": "release",
     "owner": "zeek",
-    "ref": "v9.0.1",
+    "ref": "v9.0.2",
     "repo": "zeek"
   }
 ]
