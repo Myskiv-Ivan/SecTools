@@ -35,10 +35,10 @@
     "repo": "kics"
   },
   {
-    "date": "2026-11-27",
+    "date": "2026-12-20",
     "kind": "release",
     "owner": "CycloneDX",
-    "ref": "v13.9.0",
+    "ref": "v13.11.0",
     "repo": "cdxgen"
   },
   {
@@ -84,10 +84,10 @@
     "repo": "Havoc"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-18",
     "kind": "release",
     "owner": "MISP",
-    "ref": "v3.0.0",
+    "ref": "v3.0.1",
     "repo": "MISP"
   },
   {
@@ -112,10 +112,10 @@
     "repo": "ghidra"
   },
   {
-    "date": "2026-10-29",
+    "date": "2026-12-15",
     "kind": "release",
     "owner": "OISF",
-    "ref": "suricata-8.0.8",
+    "ref": "suricata-8.0.9",
     "repo": "suricata"
   },
   {
@@ -140,10 +140,10 @@
     "repo": "phpvulhunter"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-15",
     "kind": "release",
     "owner": "OpenCTI-Platform",
-    "ref": "7.261210.0",
+    "ref": "7.261215.0",
     "repo": "opencti"
   },
   {
@@ -196,10 +196,10 @@
     "repo": "sonarqube"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-16",
     "kind": "release",
     "owner": "SpecterOps",
-    "ref": "v9.11.0",
+    "ref": "v9.11.2",
     "repo": "BloodHound"
   },
   {
@@ -238,10 +238,10 @@
     "repo": "domained"
   },
   {
-    "date": "2026-11-23",
+    "date": "2026-12-17",
     "kind": "release",
     "owner": "Velocidex",
-    "ref": "v0.77.4",
+    "ref": "v0.77.5",
     "repo": "velociraptor"
   },
   {
@@ -266,17 +266,17 @@
     "repo": "r3con1z3r"
   },
   {
-    "date": "2026-11-18",
+    "date": "2026-12-17",
     "kind": "release",
     "owner": "anchore",
-    "ref": "v0.122.1",
+    "ref": "v0.124.0",
     "repo": "grype"
   },
   {
-    "date": "2026-11-16",
+    "date": "2026-12-16",
     "kind": "release",
     "owner": "anchore",
-    "ref": "v1.57.2",
+    "ref": "v1.58.0",
     "repo": "syft"
   },
   {
@@ -364,10 +364,10 @@
     "repo": "NoSQLMap"
   },
   {
-    "date": "2025-12-20",
+    "date": "2026-12-20",
     "kind": "release",
     "owner": "commixproject",
-    "ref": "v4.1",
+    "ref": "v4.2",
     "repo": "commix"
   },
   {
@@ -455,10 +455,10 @@
     "repo": "impacket"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-16",
     "kind": "release",
     "owner": "frida",
-    "ref": "17.31.1",
+    "ref": "17.32.1",
     "repo": "frida"
   },
   {
@@ -490,10 +490,10 @@
     "repo": "golismero"
   },
   {
-    "date": "2026-11-09",
+    "date": "2026-12-17",
     "kind": "release",
     "owner": "google",
-    "ref": "v2.7.1",
+    "ref": "v2.8.0",
     "repo": "osv-scanner"
   },
   {
@@ -504,10 +504,10 @@
     "repo": "tsunami-security-scanner"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-21",
     "kind": "release",
     "owner": "greenbone",
-    "ref": "v23.53.1",
+    "ref": "v23.54.1",
     "repo": "openvas-scanner"
   },
   {
@@ -553,10 +553,10 @@
     "repo": "Detect-It-Easy"
   },
   {
-    "date": "2026-11-27",
+    "date": "2026-12-15",
     "kind": "release",
     "owner": "infobyte",
-    "ref": "v5.26.0",
+    "ref": "v5.26.1",
     "repo": "faraday"
   },
   {
@@ -623,10 +623,10 @@
     "repo": "subDomainsBrute"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-15",
     "kind": "release",
     "owner": "llvm",
-    "ref": "llvmorg-23.1.7",
+    "ref": "llvmorg-23.1.8",
     "repo": "llvm-project"
   },
   {
@@ -651,10 +651,10 @@
     "repo": "infersharp"
   },
   {
-    "date": "2026-10-25",
+    "date": "2026-12-15",
     "kind": "release",
     "owner": "mitmproxy",
-    "ref": "v12.3.1",
+    "ref": "v12.3.2",
     "repo": "mitmproxy"
   },
   {
@@ -784,10 +784,10 @@
     "repo": "subfinder"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-20",
     "kind": "release",
     "owner": "projectdiscovery",
-    "ref": "v0.3.14",
+    "ref": "v0.3.15",
     "repo": "wappalyzergo"
   },
   {
@@ -861,10 +861,10 @@
     "repo": "awesome-security"
   },
   {
-    "date": "2026-10-23",
+    "date": "2026-12-21",
     "kind": "release",
     "owner": "securego",
-    "ref": "v2.30.0",
+    "ref": "v2.31.0",
     "repo": "gosec"
   },
   {
@@ -875,10 +875,10 @@
     "repo": "security-code-scan"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-17",
     "kind": "release",
     "owner": "semgrep",
-    "ref": "v1.189.0",
+    "ref": "v1.190.0",
     "repo": "semgrep"
   },
   {
@@ -938,10 +938,10 @@
     "repo": "snort3"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "kind": "release",
     "owner": "snyk",
-    "ref": "v1.1309.1",
+    "ref": "v1.1310.0",
     "repo": "cli"
   },
   {
@@ -1015,10 +1015,10 @@
     "repo": "waybackurls"
   },
   {
-    "date": "2026-11-23",
+    "date": "2026-12-17",
     "kind": "release",
     "owner": "trufflesecurity",
-    "ref": "v3.100.1",
+    "ref": "v3.100.2",
     "repo": "trufflehog"
   },
   {
@@ -1050,17 +1050,17 @@
     "repo": "volatility3"
   },
   {
-    "date": "2026-12-11",
+    "date": "2026-12-18",
     "kind": "release",
     "owner": "wapiti-scanner",
-    "ref": "3.3.7",
+    "ref": "3.3.8",
     "repo": "wapiti"
   },
   {
-    "date": "2026-11-25",
+    "date": "2026-12-15",
     "kind": "release",
     "owner": "wazuh",
-    "ref": "v4.14.11",
+    "ref": "v5.0.0",
     "repo": "wazuh"
   },
   {
