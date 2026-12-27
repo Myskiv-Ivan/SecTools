@@ -208,6 +208,7 @@ Dynamic and interactive analysis of running applications.
 | **PT Application Inspector**<br>[ptsecurity.com](https://www.ptsecurity.com/ww-en/products/ai/) | SAST/DAST | Commercial application analyzer (Positive Technologies) | 🔴 | — |
 | **CloudSploit**<br>[GitHub](https://github.com/aquasecurity/cloudsploit) | Cloud | Misconfiguration checks for AWS / Azure / GCP / Oracle | 🟢 | [2024-09-24](https://github.com/aquasecurity/cloudsploit/releases)<br>`release` |
 | **Mend (WhiteSource)**<br>[mend.io](https://www.mend.io/) | SCA / AppSec | Commercial open-source risk platform | 🔴 | — |
+| **Barrion**<br>[barrion.io](https://barrion.io/ai-pentesting) | DAST / Pentest | Agentic pentesting for web apps and APIs, on demand or on a schedule | ☁️ | — |
 
 ---
 
