@@ -26,6 +26,9 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/update-activity.py
 
+      - name: Check catalog consistency
+        run: python3 -m unittest discover -s scripts
+
       - name: Commit if changed
         run: |
           if git diff --quiet -- README.md data/activity.json; then

@@ -35,17 +35,10 @@
     "repo": "kics"
   },
   {
-    "date": "2026-12-20",
-    "kind": "release",
-    "owner": "CycloneDX",
-    "ref": "v13.11.0",
-    "repo": "cdxgen"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-24",
     "kind": "release",
     "owner": "DefectDojo",
-    "ref": "3.6.100",
+    "ref": "3.6.201",
     "repo": "django-DefectDojo"
   },
   {
@@ -61,6 +54,13 @@
     "owner": "Ericsson",
     "ref": "v6.29.3",
     "repo": "codechecker"
+  },
+  {
+    "date": "2018-04-02",
+    "kind": "release",
+    "owner": "FeeiCN",
+    "ref": "v2.0.0-alpha.6",
+    "repo": "Cobra"
   },
   {
     "date": "2021-08-03",
@@ -84,10 +84,10 @@
     "repo": "Havoc"
   },
   {
-    "date": "2026-12-18",
+    "date": "2026-12-23",
     "kind": "release",
     "owner": "MISP",
-    "ref": "v3.0.1",
+    "ref": "v3.0.2",
     "repo": "MISP"
   },
   {
@@ -126,6 +126,13 @@
     "repo": "gobuster"
   },
   {
+    "date": "2026-11-01",
+    "kind": "release",
+    "owner": "OWASP",
+    "ref": "v1.4.1",
+    "repo": "pytm"
+  },
+  {
     "date": "2026-05-10",
     "kind": "release",
     "owner": "OWASP",
@@ -140,17 +147,17 @@
     "repo": "phpvulhunter"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-24",
     "kind": "release",
     "owner": "OpenCTI-Platform",
-    "ref": "7.261215.0",
+    "ref": "7.261224.0",
     "repo": "opencti"
   },
   {
-    "date": "2026-02-23",
+    "date": "2026-12-24",
     "kind": "release",
     "owner": "Pennyw0rth",
-    "ref": "v1.5.1",
+    "ref": "v1.6.0",
     "repo": "NetExec"
   },
   {
@@ -175,10 +182,10 @@
     "repo": "binwalk"
   },
   {
-    "date": "2025-02-23",
+    "date": "2026-12-27",
     "kind": "release",
     "owner": "RustScan",
-    "ref": "2.4.1",
+    "ref": "4.0.1",
     "repo": "RustScan"
   },
   {
@@ -210,10 +217,10 @@
     "repo": "SharpHound"
   },
   {
-    "date": "2026-10-20",
+    "date": "2026-12-23",
     "kind": "release",
     "owner": "TheHive-Project",
-    "ref": "4.2.0",
+    "ref": "4.2.0-2",
     "repo": "Cortex"
   },
   {
@@ -238,10 +245,10 @@
     "repo": "domained"
   },
   {
-    "date": "2026-12-17",
+    "date": "2026-12-22",
     "kind": "release",
     "owner": "Velocidex",
-    "ref": "v0.77.5",
+    "ref": "v0.77.6",
     "repo": "velociraptor"
   },
   {
@@ -336,10 +343,10 @@
     "repo": "beef"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-23",
     "kind": "release",
     "owner": "bridgecrewio",
-    "ref": "3.4.15",
+    "ref": "3.4.16",
     "repo": "checkov"
   },
   {
@@ -348,6 +355,13 @@
     "owner": "caido",
     "ref": "v0.60.1",
     "repo": "caido"
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "release",
+    "owner": "cdxgen",
+    "ref": "v13.12.0",
+    "repo": "cdxgen"
   },
   {
     "date": "2024-07-19",
@@ -371,6 +385,20 @@
     "repo": "commix"
   },
   {
+    "date": "2026-09-22",
+    "kind": "release",
+    "owner": "confident-ai",
+    "ref": "python-v4.2.4",
+    "repo": "deepeval"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "release",
+    "owner": "cppcheck-opensource",
+    "ref": "2.23.0",
+    "repo": "cppcheck"
+  },
+  {
     "date": "2026-10-27",
     "kind": "release",
     "owner": "danielmiessler",
@@ -378,11 +406,11 @@
     "repo": "SecLists"
   },
   {
-    "date": "2026-12-11",
+    "date": "2026-12-13",
     "kind": "release",
-    "owner": "danmar",
-    "ref": "2.23.0",
-    "repo": "cppcheck"
+    "owner": "dependency-check",
+    "ref": "v13.1.0",
+    "repo": "DependencyCheck"
   },
   {
     "date": "2023-12-20",
@@ -455,10 +483,10 @@
     "repo": "impacket"
   },
   {
-    "date": "2026-12-16",
+    "date": "2026-12-23",
     "kind": "release",
     "owner": "frida",
-    "ref": "17.32.1",
+    "ref": "17.32.3",
     "repo": "frida"
   },
   {
@@ -483,6 +511,13 @@
     "repo": "gitleaks"
   },
   {
+    "date": "2025-01-13",
+    "kind": "release",
+    "owner": "golang",
+    "ref": "v1.1.4",
+    "repo": "vuln"
+  },
+  {
     "date": "2020-04-16",
     "kind": "commit",
     "owner": "golismero",
@@ -490,10 +525,10 @@
     "repo": "golismero"
   },
   {
-    "date": "2026-12-17",
+    "date": "2026-12-22",
     "kind": "release",
     "owner": "google",
-    "ref": "v2.8.0",
+    "ref": "v2.8.1",
     "repo": "osv-scanner"
   },
   {
@@ -504,10 +539,10 @@
     "repo": "tsunami-security-scanner"
   },
   {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "kind": "release",
     "owner": "greenbone",
-    "ref": "v23.54.1",
+    "ref": "v23.54.2",
     "repo": "openvas-scanner"
   },
   {
@@ -518,10 +553,10 @@
     "repo": "knock"
   },
   {
-    "date": "2026-11-08",
+    "date": "2026-12-27",
     "kind": "release",
     "owner": "hahwul",
-    "ref": "v3.3.0",
+    "ref": "v3.4.0",
     "repo": "dalfox"
   },
   {
@@ -572,13 +607,6 @@
     "owner": "j3ssie",
     "ref": "v5.1.4",
     "repo": "Osmedeus"
-  },
-  {
-    "date": "2025-02-17",
-    "kind": "release",
-    "owner": "jeremylong",
-    "ref": "v12.1.0",
-    "repo": "DependencyCheck"
   },
   {
     "date": "2025-05-14",
@@ -686,6 +714,20 @@
     "repo": "nmap"
   },
   {
+    "date": "2026-12-16",
+    "kind": "release",
+    "owner": "opengrep",
+    "ref": "v2.2.0",
+    "repo": "opengrep"
+  },
+  {
+    "date": "2026-06-16",
+    "kind": "release",
+    "owner": "openvex",
+    "ref": "v0.4.4",
+    "repo": "vexctl"
+  },
+  {
     "date": "2013-07-08",
     "kind": "tag",
     "owner": "openwall",
@@ -707,6 +749,13 @@
     "repo": "ossec-hids"
   },
   {
+    "date": "2026-11-19",
+    "kind": "release",
+    "owner": "ossf",
+    "ref": "v5.7.0",
+    "repo": "scorecard"
+  },
+  {
     "date": "2026-10-25",
     "kind": "release",
     "owner": "owasp-amass",
@@ -714,10 +763,17 @@
     "repo": "amass"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-25",
+    "kind": "release",
+    "owner": "owasp-dep-scan",
+    "ref": "v7.0.0",
+    "repo": "dep-scan"
+  },
+  {
+    "date": "2026-12-21",
     "kind": "release",
     "owner": "owasp-modsecurity",
-    "ref": "v3.0.18",
+    "ref": "v3.0.19",
     "repo": "ModSecurity"
   },
   {
@@ -784,11 +840,18 @@
     "repo": "subfinder"
   },
   {
-    "date": "2026-12-20",
+    "date": "2026-12-27",
     "kind": "release",
     "owner": "projectdiscovery",
-    "ref": "v0.3.15",
+    "ref": "v0.3.16",
     "repo": "wappalyzergo"
+  },
+  {
+    "date": "2026-12-13",
+    "kind": "release",
+    "owner": "promptfoo",
+    "ref": "0.128.0",
+    "repo": "promptfoo"
   },
   {
     "date": "2026-12-11",
@@ -803,6 +866,13 @@
     "owner": "pumasecurity",
     "ref": "2.4.11",
     "repo": "puma-scan"
+  },
+  {
+    "date": "2026-06-10",
+    "kind": "release",
+    "owner": "pypa",
+    "ref": "v2.10.1",
+    "repo": "pip-audit"
   },
   {
     "date": "2026-11-05",
@@ -824,6 +894,20 @@
     "owner": "redcanaryco",
     "ref": null,
     "repo": "atomic-red-team"
+  },
+  {
+    "date": "2026-12-27",
+    "kind": "release",
+    "owner": "renovatebot",
+    "ref": "45.56.0",
+    "repo": "renovate"
+  },
+  {
+    "date": "2026-03-30",
+    "kind": "release",
+    "owner": "rhysd",
+    "ref": "v1.7.12",
+    "repo": "actionlint"
   },
   {
     "date": "2026-06-30",
@@ -852,13 +936,6 @@
     "owner": "s0md3v",
     "ref": "v1.3.0",
     "repo": "Photon"
-  },
-  {
-    "date": "2026-01-11",
-    "kind": "commit",
-    "owner": "sbilly",
-    "ref": null,
-    "repo": "awesome-security"
   },
   {
     "date": "2026-12-21",
@@ -908,6 +985,13 @@
     "owner": "siberas",
     "ref": "v1.0.1",
     "repo": "watobo"
+  },
+  {
+    "date": "2026-12-17",
+    "kind": "release",
+    "owner": "sigstore",
+    "ref": "v3.1.7",
+    "repo": "cosign"
   },
   {
     "date": "2026-05-07",
@@ -1015,10 +1099,10 @@
     "repo": "waybackurls"
   },
   {
-    "date": "2026-12-17",
+    "date": "2026-12-22",
     "kind": "release",
     "owner": "trufflesecurity",
-    "ref": "v3.100.2",
+    "ref": "v3.101.0",
     "repo": "trufflehog"
   },
   {
@@ -1071,13 +1155,6 @@
     "repo": "wireshark"
   },
   {
-    "date": "2018-04-02",
-    "kind": "release",
-    "owner": "wufeifei",
-    "ref": "v2.0.0-alpha.6",
-    "repo": "cobra"
-  },
-  {
     "date": "2020-01-20",
     "kind": "release",
     "owner": "yanxiu0614",
@@ -1085,10 +1162,10 @@
     "repo": "subdomain3"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-24",
     "kind": "release",
     "owner": "yogeshojha",
-    "ref": "v3.0.1",
+    "ref": "v3.0.2",
     "repo": "rengine"
   },
   {
@@ -1104,5 +1181,12 @@
     "owner": "zeek",
     "ref": "v9.0.2",
     "repo": "zeek"
+  },
+  {
+    "date": "2026-11-22",
+    "kind": "release",
+    "owner": "zizmorcore",
+    "ref": "v1.33.1",
+    "repo": "zizmor"
   }
 ]

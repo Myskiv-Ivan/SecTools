@@ -3,7 +3,7 @@
 
 Priority per repo:
   1) latest GitHub Release published_at  -> kind=release
-  2) latest git tag commit/tagger date   -> kind=tag
+  2) first GitHub tag commit date        -> kind=tag
   3) latest commit committer date        -> kind=commit
 
 Requires: GitHub CLI (`gh`) authenticated (`gh auth login`).
@@ -24,16 +24,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-GITHUB_URL_RE = re.compile(r"https://github\.com/([^/\s\)]+)/([^/\s\)#]+)")
-SHIELDS_OR_DATE_RE = re.compile(
-    r"(?:"
-    r"\[!\[[^\]]*\]\(https://img\.shields\.io/github/[^)]+\)\]\([^)]+\)"
-    r"|"
-    r"\[[0-9]{4}-[0-9]{2}-[0-9]{2}\]\([^)]+\)(?:<br>`?(?:release|tag|commit)`?)?"
-    r"|"
-    r"`?[0-9]{4}-[0-9]{2}-[0-9]{2}`?(?:<br>`?(?:release|tag|commit)`?)?"
-    r")"
-)
+GITHUB_URL_RE = re.compile(r"https://github\.com/([\w.-]+)/([\w.-]+)(?=[/)#?])")
 
 
 def gh_api(path: str, jq: str | None = None) -> tuple[int, str, str]:
@@ -59,63 +50,33 @@ def fetch_activity(owner: str, repo: str) -> dict:
             "date": (published or "")[:10],
         }
 
-    code, tag, err = gh_api(f"repos/{owner}/{repo}/tags?per_page=1", ".[0].name // empty")
-    if code == 0 and tag:
-        date = None
-        # Prefer commit metadata behind the tag name via commits API on the tag ref
-        code2, commit_date, _ = gh_api(
-            f"repos/{owner}/{repo}/commits/{tag}",
-            ".commit.committer.date // empty",
-        )
-        if code2 == 0 and commit_date:
-            date = commit_date[:10]
-        else:
-            code3, sha, _ = gh_api(
-                f"repos/{owner}/{repo}/git/ref/tags/{tag}",
-                ".object.sha // empty",
-            )
-            if code3 == 0 and sha:
-                code4, tag_date, _ = gh_api(
-                    f"repos/{owner}/{repo}/git/tags/{sha}",
-                    ".tagger.date // empty",
-                )
-                if code4 == 0 and tag_date:
-                    date = tag_date[:10]
-                else:
-                    code5, commit_date, _ = gh_api(
-                        f"repos/{owner}/{repo}/commits/{sha}",
-                        ".commit.committer.date // empty",
-                    )
-                    if code5 == 0 and commit_date:
-                        date = commit_date[:10]
-        return {
-            "owner": owner,
-            "repo": repo,
-            "kind": "tag",
-            "ref": tag,
-            "date": date,
-        }
+    if code and "HTTP 404" not in err:
+        raise RuntimeError(f"{owner}/{repo}: {err}")
 
-    code, out, err = gh_api(
-        f"repos/{owner}/{repo}/commits?per_page=1",
-        ".[0].commit.committer.date // empty",
+    code, tag, err = gh_api(
+        f"repos/{owner}/{repo}/tags?per_page=1",
+        '.[0] | select(. != null) | .name + "\\t" + .commit.sha',
     )
-    if code == 0 and out:
-        return {
-            "owner": owner,
-            "repo": repo,
-            "kind": "commit",
-            "ref": None,
-            "date": out[:10],
-        }
+    if code:
+        raise RuntimeError(f"{owner}/{repo}: {err}")
+    if tag:
+        ref, sha = tag.split("\t")
+        path = f"repos/{owner}/{repo}/commits/{sha}"
+        query = ".commit.committer.date"
+    else:
+        ref = None
+        path = f"repos/{owner}/{repo}/commits?per_page=1"
+        query = ".[0].commit.committer.date"
 
+    code, out, err = gh_api(path, query)
+    if code or not out or out == "null":
+        raise RuntimeError(f"{owner}/{repo}: {err or 'missing commit date'}")
     return {
         "owner": owner,
         "repo": repo,
-        "kind": "unknown",
-        "ref": None,
-        "date": None,
-        "error": err[:200],
+        "kind": "tag" if tag else "commit",
+        "ref": ref,
+        "date": out[:10],
     }
 
 
@@ -136,119 +97,32 @@ def activity_cell(info: dict) -> str:
     return f"[{date}]({url})<br>`{kind}`"
 
 
+def activity_rows(readme: str):
+    columns = None
+    for index, line in enumerate(readme.splitlines()):
+        if not line.startswith("|"):
+            columns = None
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if cells[0] == "Tool" and "Activity" in cells:
+            columns = cells
+        elif columns and not cells[0].startswith("-"):
+            if len(cells) != len(columns):
+                raise ValueError(f"Unexpected column count on line {index + 1}")
+            match = GITHUB_URL_RE.search(cells[0])
+            yield index, cells, columns.index("Activity"), match.groups() if match else None
+
+
 def collect_repos(readme: str) -> list[tuple[str, str]]:
-    repos = sorted(set(GITHUB_URL_RE.findall(readme)))
-    cleaned: list[tuple[str, str]] = []
-    for owner, repo in repos:
-        if owner in {"advisories"}:
-            continue
-        if any(ch in repo for ch in "?#"):
-            continue
-        cleaned.append((owner, repo))
-    return cleaned
+    return sorted({repo for _, _, _, repo in activity_rows(readme) if repo})
 
 
 def patch_readme(readme: str, activity: dict[tuple[str, str], dict]) -> str:
-    lines_out: list[str] = []
-    header_cols: list[str] | None = None
-
-    for line in readme.splitlines():
-        if not line.startswith("|"):
-            header_cols = None
-            lines_out.append(line)
-            continue
-
-        if re.match(r"^\|\s*-+", line):
-            lines_out.append(line)
-            continue
-
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if cells and cells[0] in {
-            "Tool",
-            "Source",
-            "Service",
-            "Directory",
-            "Region",
-            "Icon",
-            "Abbreviation",
-            "Tag",
-        }:
-            # normalize activity header name
-            cells = [
-                "Activity" if c in {"Updated", "Last update", "Activity"} else c
-                for c in cells
-            ]
-            header_cols = cells
-            lines_out.append("| " + " | ".join(cells) + " |")
-            continue
-
-        if not header_cols or "Activity" not in header_cols:
-            lines_out.append(line)
-            continue
-
-        activity_idx = header_cols.index("Activity")
-        # find first github repo mentioned in the row (usually Tool cell)
-        matches = GITHUB_URL_RE.findall(line)
-        if not matches:
-            # keep em-dash for non-github
-            if activity_idx < len(cells):
-                cells[activity_idx] = "—"
-            while len(cells) < len(header_cols):
-                cells.append("")
-            lines_out.append("| " + " | ".join(cells[: len(header_cols)]) + " |")
-            continue
-
-        owner, repo = matches[0]
-        info = activity.get((owner, repo))
-        if info is None:
-            info = {"owner": owner, "repo": repo, "kind": "unknown", "date": None}
-
-        while len(cells) < len(header_cols):
-            cells.append("")
-        cells[activity_idx] = activity_cell(info)
-        lines_out.append("| " + " | ".join(cells[: len(header_cols)]) + " |")
-
-    return "\n".join(lines_out) + "\n"
-
-
-def replace_activity_legend(readme: str) -> str:
-    legend = """In tables, the **name** is on the first line and the **link** on the next (`<br>`).
-
-**Activity** shows a full ISO date (`YYYY-MM-DD`), preferred signal first:
-
-| Marker | Meaning |
-|---|---|
-| `release` | Latest **GitHub Release** publish date |
-| `tag` | Latest git **tag** date (no GitHub Release) |
-| `commit` | Latest git **commit** date (fallback; may include bots) |
-| `—` | No public GitHub repo |
-
-Refresh dates:
-
-```bash
-python3 scripts/update-activity.py
-```
-
-Or let GitHub Actions refresh them on a schedule (see `.github/workflows/update-activity.yml`).
-"""
-
-    readme = re.sub(
-        r"In tables, the \*\*name\*\*.*?(?=\n## Table of Contents)",
-        legend + "\n",
-        readme,
-        count=1,
-        flags=re.S,
-    )
-    # backward-compatible if old "Activity badges" block exists without the intro sentence
-    if "**Activity** shows a full ISO date" not in readme:
-        readme = re.sub(
-            r"\*\*Activity badges\*\*.*?(?=\n## Table of Contents)",
-            legend.split("\n", 2)[-1],
-            readme,
-            count=1,
-            flags=re.S,
-        )
-    return readme
+    lines = readme.splitlines()
+    for index, cells, slot, repo in activity_rows(readme):
+        cells[slot] = activity_cell(activity[repo]) if repo else "—"
+        lines[index] = "| " + " | ".join(cells) + " |"
+    return "\n".join(lines) + "\n"
 
 
 def main() -> int:
@@ -258,14 +132,15 @@ def main() -> int:
     parser.add_argument("--workers", type=int, default=12)
     args = parser.parse_args()
 
-    # ensure gh works
-    probe = subprocess.run(["gh", "auth", "status"], capture_output=True, text=True)
-    if probe.returncode != 0:
-        print("gh is not authenticated. Run: gh auth login", file=sys.stderr)
+    code, _, err = gh_api("rate_limit")
+    if code:
+        print(err, file=sys.stderr)
         return 1
 
     readme = args.readme.read_text()
     repos = collect_repos(readme)
+    if not repos:
+        parser.error("No GitHub repositories in activity tables")
     print(f"Fetching activity for {len(repos)} repos...")
 
     results: list[dict] = []
@@ -278,15 +153,15 @@ def main() -> int:
     print("kinds:", dict(Counter(r["kind"] for r in results)))
     missing = [r for r in results if not r.get("date")]
     if missing:
-        print(f"warning: {len(missing)} repos without dates")
+        print(f"error: {len(missing)} repos without dates", file=sys.stderr)
+        return 1
 
+    activity = {(r["owner"], r["repo"]): r for r in results}
+    updated = patch_readme(readme, activity)
     args.data.parent.mkdir(parents=True, exist_ok=True)
     args.data.write_text(json.dumps(results, indent=2, sort_keys=True) + "\n")
     print(f"wrote {args.data}")
 
-    activity = {(r["owner"], r["repo"]): r for r in results}
-    updated = patch_readme(readme, activity)
-    updated = replace_activity_legend(updated)
     args.readme.write_text(updated)
     print(f"updated {args.readme}")
     return 0
