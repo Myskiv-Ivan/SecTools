@@ -140,7 +140,7 @@ Find vulnerabilities in source code without running the application.
 | **Brakeman**<br>[GitHub](https://github.com/presidentbeef/brakeman) | Ruby on Rails | Rails-focused static security scanner | 🟢 | [2026-11-20](https://github.com/presidentbeef/brakeman/releases)<br>`release` |
 | **Find Security Bugs**<br>[GitHub](https://github.com/find-sec-bugs/find-sec-bugs) | Java, Android, Scala, Kotlin, Groovy | SpotBugs plugin for web / Android security | 🟢 | [2025-06-17](https://github.com/find-sec-bugs/find-sec-bugs/releases)<br>`release` |
 | **SpotBugs**<br>[GitHub](https://github.com/spotbugs/spotbugs) | Java | Static analysis of Java bytecode | 🟢 | [2026-10-12](https://github.com/spotbugs/spotbugs/releases)<br>`release` |
-| **PMD**<br>[GitHub](https://github.com/pmd/pmd) | Multilang | Static analysis for quality and security rules | 🟢 | [2026-11-27](https://github.com/pmd/pmd/releases)<br>`release` |
+| **PMD**<br>[GitHub](https://github.com/pmd/pmd) | Multilang | Static analysis for quality and security rules | 🟢 | [2026-12-28](https://github.com/pmd/pmd/releases)<br>`release` |
 | **Security Code Scan**<br>[GitHub](https://github.com/security-code-scan/security-code-scan) | C#, VB.NET | Roslyn analyzer for .NET vulnerabilities | 🟢 | [2022-09-05](https://github.com/security-code-scan/security-code-scan/releases)<br>`release` |
 | **Infer#**<br>[GitHub](https://github.com/microsoft/infersharp) | C# | Interprocedural .NET analysis based on Facebook Infer | 🟢 | [2023-05-31](https://github.com/microsoft/infersharp/releases)<br>`release` |
 | **Insider**<br>[GitHub](https://github.com/insidersec/insider) | Java, Kotlin, Swift, .NET, JS | CLI SAST for multiple stacks | 🟢 | [2021-01-26](https://github.com/insidersec/insider/releases)<br>`release` |
@@ -213,7 +213,7 @@ Dependency and infrastructure-as-code analysis.
 | **govulncheck**<br>[GitHub](https://github.com/golang/vuln) | Go | Identify calls to vulnerable functions in Go dependencies | 🟢 | [2025-01-13](https://github.com/golang/vuln/releases)<br>`release` |
 | **Snyk**<br>[GitHub](https://github.com/snyk/cli) | SCA / IaC | Scan code, dependencies, containers, and IaC | 🟡 | [2026-12-18](https://github.com/snyk/cli/releases)<br>`release` |
 | **Mend (WhiteSource)**<br>[mend.io](https://www.mend.io/) | SCA / AppSec | Commercial open-source risk platform | 🔴 | — |
-| **Checkov**<br>[GitHub](https://github.com/bridgecrewio/checkov) | IaC | Policy-as-code for Terraform, K8s, CloudFormation, Docker | 🟢 | [2026-12-23](https://github.com/bridgecrewio/checkov/releases)<br>`release` |
+| **Checkov**<br>[GitHub](https://github.com/bridgecrewio/checkov) | IaC | Policy-as-code for Terraform, K8s, CloudFormation, Docker | 🟢 | [2026-12-27](https://github.com/bridgecrewio/checkov/releases)<br>`release` |
 | **KICS**<br>[GitHub](https://github.com/Checkmarx/kics) | IaC | Keeping Infrastructure as Code Secure — multi-IaC scanner | 🟢 | [2026-12-04](https://github.com/Checkmarx/kics/releases)<br>`release` |
 | **tfsec**<br>[GitHub](https://github.com/aquasecurity/tfsec) | IaC | Terraform scanner now part of Trivy | 🟢 | [2025-05-02](https://github.com/aquasecurity/tfsec/releases)<br>`release` |
 | **Terrascan** (Archived)<br>[GitHub](https://github.com/tenable/terrascan) | IaC | Compliance / security scanning for IaC | 🟢 | [2024-09-18](https://github.com/tenable/terrascan/releases)<br>`release` |
@@ -227,7 +227,7 @@ Dependency and infrastructure-as-code analysis.
 | **actionlint**<br>[GitHub](https://github.com/rhysd/actionlint) | GitHub Actions | Check workflow syntax, expressions and job dependencies | 🟢 | [2026-03-30](https://github.com/rhysd/actionlint/releases)<br>`release` |
 | **zizmor**<br>[GitHub](https://github.com/zizmorcore/zizmor) | GitHub Actions | Review workflow permissions and unsafe use of untrusted inputs | 🟢 | [2026-11-22](https://github.com/zizmorcore/zizmor/releases)<br>`release` |
 | **OpenSSF Scorecard**<br>[GitHub](https://github.com/ossf/scorecard) | Project health | Assess security practices such as branch protection and dependency pinning | 🟢 | [2026-11-19](https://github.com/ossf/scorecard/releases)<br>`release` |
-| **Renovate**<br>[GitHub](https://github.com/renovatebot/renovate) | Remediation | Open pull requests for dependency updates | 🟢 | [2026-12-27](https://github.com/renovatebot/renovate/releases)<br>`release` |
+| **Renovate**<br>[GitHub](https://github.com/renovatebot/renovate) | Remediation | Open pull requests for dependency updates | 🟢 | [2026-12-28](https://github.com/renovatebot/renovate/releases)<br>`release` |
 | **Cosign**<br>[GitHub](https://github.com/sigstore/cosign) | Artifact signing | Sign and verify container images and files | 🟢 | [2026-12-17](https://github.com/sigstore/cosign/releases)<br>`release` |
 | **vexctl**<br>[GitHub](https://github.com/openvex/vexctl) | VEX | Document whether a vulnerability affects a specific product version | 🟢 | [2026-06-16](https://github.com/openvex/vexctl/releases)<br>`release` |
 

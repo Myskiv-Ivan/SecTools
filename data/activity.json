@@ -343,10 +343,10 @@
     "repo": "beef"
   },
   {
-    "date": "2026-12-23",
+    "date": "2026-12-27",
     "kind": "release",
     "owner": "bridgecrewio",
-    "ref": "3.4.16",
+    "ref": "3.4.18",
     "repo": "checkov"
   },
   {
@@ -784,10 +784,10 @@
     "repo": "codemodder-python"
   },
   {
-    "date": "2026-11-27",
+    "date": "2026-12-28",
     "kind": "release",
     "owner": "pmd",
-    "ref": "pmd_releases/7.30.0",
+    "ref": "pmd_releases/7.31.0",
     "repo": "pmd"
   },
   {
@@ -896,10 +896,10 @@
     "repo": "atomic-red-team"
   },
   {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "kind": "release",
     "owner": "renovatebot",
-    "ref": "45.56.0",
+    "ref": "45.57.0",
     "repo": "renovate"
   },
   {
